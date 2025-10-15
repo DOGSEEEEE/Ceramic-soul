@@ -1,0 +1,103 @@
+@use "/src/sass/base/variables.scss" as *;
+
+.footer {
+    margin-top: 60px;
+    .container {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+    }
+    padding: 50px 0;
+    background-color: $dark;
+    &__wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 40px;
+        }
+    &__item {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        align-items: start;
+        &-sub {
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+            .title-h4 {
+                margin-bottom: 40px ;
+            }
+            ul {
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+            }
+        }
+        &-links {
+            flex-direction: row;
+            gap: 66px;
+            flex-wrap: wrap;
+        }
+    }
+    &__text {
+        font-weight: 400;
+        font-size: 16px;
+        color: $light;
+        list-style: none;
+        padding: 0;
+        a {
+            color: $light;
+            text-decoration: none;
+        }
+    }
+    &__input {
+        background-color: transparent;
+        border: none;
+        border-bottom: 1px solid $light;
+    }
+    &__input-block {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        width: 293px;
+        min-height: 91px;
+        color: $light;
+    }
+    &__label-block {
+        display: flex;
+        flex-direction: column;
+    }
+    &__checkbox {
+        display: flex;
+        gap: 16px;
+        a {
+            color: #a22dc6;
+            text-decoration: none;
+            margin-left: 2px;
+        }
+    }
+    &__icons {
+        display: flex;
+        gap: 10px;
+        font-size: 24px;
+        a {
+            color: $light;
+        }
+    }
+    &__copyright {
+        display: block;
+        color: $light;
+        font-weight: 400;
+        font-size: 14px;
+        margin: 0 auto;
+    }
+}
+
+@media screen and (min-width:768px) {
+    .footer {
+        &__wrapper {
+            flex-direction: row;
+        }
+    }
+}
